@@ -1,3 +1,1 @@
-put test plans here or bald -aceius  
-(and eternally unhappy) - owen  
-(unless Leif) - leif  
+This wiki is where we store testing procedures - step by step plans for how to verify a certain system or command is functional. Perhaps one day, we will be able to automate testing of robot code, but for now this will suffice.
