@@ -5,9 +5,8 @@ THIS TEST PLAN IS SPONSORED BY WALRUSCORP, INC.
 2. Check `src/main/java/frc/robot/subsystems/wrist/WristConstants.java`
 3. Go through each constant listed here:
     1. CAN IDs
-    3. PID and Feedforward values
-    4. Gear ratio (may need to check CAD or motor specs for this)
-    5. Arm length (check against physical arm)
+    2. Gear ratio (may need to check CAD or motor specs for this)
+    3. Arm length (check against physical arm)
 **IF ANY VALUES SEEM QUESTIONABLE, CHECK THEM AGAINST THE ROBOT**
 4. Build robot code and install on robot
 3. Get Xbox controller and connect Driver Station to robot
@@ -23,6 +22,10 @@ THIS TEST PLAN IS SPONSORED BY WALRUSCORP, INC.
 12. Physically move wrist to desired coral deposit rotation (recommended to do this by Reef for best results)
 13. Check `Wrist/PositionRad` value in AdvantageScope
 14. Update the `CORAL_DEPOSIT` constant in `WristConstants.java` to put this value as the `Rotation2d.fromRadians` argument
+
+# 🛑 STOP! Is PID and Feedforward Tuning Complete? 🛑
+Go check `WristConstants.java`, because moving the arm via software without proper PID or Feedforward tuning **could break it**!  
+**IF ANYTHING SEEMS OFF, DO NOT PROCEED WITH THE BELOW INSTRUCTIONS AND FOLLOW TEAM PID TUNING PROTOCOL**
 
 ## Testing Once Configured
 1. Enable robot
