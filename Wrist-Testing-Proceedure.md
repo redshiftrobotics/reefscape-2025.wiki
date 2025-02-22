@@ -6,4 +6,7 @@ Fill in all [constants](https://github.com/redshiftrobotics/reefscape-2025/blob/
 - *If you are simulating the robot, you must also fill in all values prefixed with `SIM_`.* You will probably need someone from design for this.
 
 ## Testing Procedure
-None yet.
+1. Put the wrist in the down position.
+2. Set `Constants.RUNNING_TEST_PLANS` to `true`.
+3. Push code and select the auto "[TEST] Rotate Wrist"
+4. Enable in auto. The wrist should rotate 90 degrees, then snap back.
