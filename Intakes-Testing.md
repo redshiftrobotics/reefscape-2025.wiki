@@ -1,6 +1,7 @@
 ## Coral Intake
 ### Setup
 Intake Constants set CAN ids.
+Make sure motors are going in the correct directions (is one inverted?)
 
 ### Coral Intake Command
 Both motors on the coral intake should spin in so a coral placed in the mechanisms will be pulled in.
