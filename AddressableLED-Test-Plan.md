@@ -11,6 +11,6 @@
 5. Connect to robot on Driver Station and attach controller
 6. Press binding that you configured earlier to run `AddressableLEDTest`
 7. Each configured section should run a scrolling rainbow pattern for 10 seconds
-8. The entire strip should turn lime green and blink on and off for 10 seconds
+8. The entire strip should turn lime green and fade on and off for 10 seconds
 9. The entire strip should turn off
 10. **IF NOT ALL OF STEPS 7-9 RUN OR DO WHAT THEY SHOULD, THERE IS A PROBLEM!!!**
